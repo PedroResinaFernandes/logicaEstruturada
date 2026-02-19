@@ -9,7 +9,7 @@ namespace logicaEstruturada
         {
             int opcao;
             Console.WriteLine("Escolha uma opção: ");
-            Console.WriteLine("1 - Média Escolar\n2 - Calculadora\n3 - Inss\n");
+            Console.WriteLine("1 - Média Escolar\n2 - Calculadora\n3 - Inss\n4 - Sala de Aula");
             opcao = int.Parse(Console.ReadLine());
 
             switch (opcao)
@@ -22,6 +22,9 @@ namespace logicaEstruturada
                     break;
                 case 3: 
                     Inss.Executar();
+                    break;
+                case 4:
+                    Saladeaula.Executar();
                     break;
                 default:
                     Console.WriteLine("Opção inválida!");
